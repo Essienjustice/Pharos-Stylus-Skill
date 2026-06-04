@@ -1,0 +1,27 @@
+[package]
+name = "counter"
+version = "0.1.0"
+edition = "2021"
+
+# Dependencies managed by pharos-cargo-stylus toolchain - run 'cargo stylus new <name>' to generate fresh.
+[dependencies]
+alloy-primitives = "=0.8.20"
+alloy-sol-types = "=0.8.20"
+mini-alloc = "0.9.0"
+stylus-sdk = "0.9.0"
+hex = "0.4.3"
+dotenv = "0.15.0"
+
+[features]
+export-abi = ["stylus-sdk/export-abi"]
+debug = ["stylus-sdk/debug"]
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "z"
+strip = true
+lto = true
+codegen-units = 1
+panic = "abort"
