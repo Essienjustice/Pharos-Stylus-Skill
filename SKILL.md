@@ -46,6 +46,8 @@ This skill writes, compiles, tests, deploys, and verifies Rust/WASM smart contra
    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
    ```
 
+   > Windows users: Install via `winget install Rustlang.Rustup` then open a new terminal session before proceeding. Do not use `winget install Rustlang.Rust.MSVC`; that installs the compiler without rustup, which is required for `rustup target add`.
+
 2. WASM build target:
    ```bash
    rustup target add wasm32-unknown-unknown

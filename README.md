@@ -31,6 +31,22 @@ git clone https://github.com/pharosnetwork/pharos-stylus-skill ~/.claude/skills/
 bash <(curl -fsSL https://raw.githubusercontent.com/pharosnetwork/pharos-stylus-skill/main/install.sh)
 ```
 
+> Note for Windows users: After installing Rust, open a new terminal session before running scaffold.js so PATH updates take effect. Use `winget install Rustlang.Rustup` to install rustup correctly.
+
+---
+
+## Demo
+
+Running `node scripts/scaffold.js` on a clean machine:
+
+- Detects missing pharos-cargo-stylus -> prints exact install command
+- Detects missing wasm32-unknown-unknown target -> prints exact install command
+- On full run: clones stylus-hello-world template, initializes project, prints all next steps including check, deploy, and interact commands
+
+![Demo screenshot showing successful scaffold of pharos-counter-demo]
+
+Confirmed working on Windows (PowerShell) with Node.js v24.15.0
+
 ---
 
 ## What the skill covers
@@ -184,6 +200,13 @@ This skill is submitted to:
 - VoltAgent/awesome-agent-skills
 - agentskills/agentskills
 - anthropics/skills
+
+---
+
+## Pharos Agent Center
+
+This skill was built for the Pharos Agent Center Skill Builder Campaign.
+https://www.pharos.xyz/agent-center
 
 ---
 
