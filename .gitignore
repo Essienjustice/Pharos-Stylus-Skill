@@ -1,0 +1,10 @@
+target/
+.env
+.private_key
+*.wasm
+*.wat
+**/*.wasm
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc

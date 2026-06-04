@@ -1,0 +1,12 @@
+{
+  "name": "@pharosnetwork/stylus-skill",
+  "version": "1.0.0",
+  "description": "Agent skill for writing, compiling, testing, and deploying Rust/WASM smart contracts to Pharos Network using pharos-cargo-stylus and the Dora VM.",
+  "keywords": ["pharos","stylus","rust","wasm","agent-skill","smart-contracts","dora-vm","evm-wasm-interop","claude-code","codex","gemini-cli"],
+  "author": "Pharos Network",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pharosnetwork/pharos-stylus-skill"
+  }
+}
